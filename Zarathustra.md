@@ -1,6 +1,6 @@
 # Zarathustra
 
-**Zarathustra** is a [[male|Zarathustra]] [[bird]] from [[Heaven|Zarathustra]]. He is [[ugly|Zarathustra]], but cannot be [[culled|Zarathustra]].
+**Zarathustra** is a [[male|Zarathustra]] [[bird|Zarathustra]] from [[Heaven|Zarathustra]]. He is [[ugly|Zarathustra]], but cannot be [[culled|Zarathustra]].
 
 ## Mispronunciations
 
